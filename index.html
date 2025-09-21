@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Cadastro de Usuário</title>
+    </head>
+    <body>
+        <header>
+            <h1>Cadastro de Usuário</h1>
+            <section>
+                <nav>
+                    <ul>
+                        <li><a href="./projeto04.html">Página Principal</a></li>
+                        <li><a href="./paginas_add/sobre_mim.html">Sobre Mim</a></li>
+                        <li><a href="./paginas_add/meus_projetos.html">Meus Projetos</a></li>
+                        <li><a href="./paginas_add/contato.html">Contato</a></li>
+                    </ul>
+                </nav>
+            </section>
+        </header>
+        <section>
+            <h3>Formulário de Cadastro</h3>
+            <form action="/enviar_dados" method="post">
+                <label for="nome"><b>Nome Completo:</b></label><br>
+                <input type="text" id="nome" name="nome"><br>
+
+                <label for="email"><b>E-mail:</b></label><br>
+                <input type="text" id="email" name="email"><br>
+
+                <label for="senha"><b>Senha:</b></label><br>
+                <input type="text" name="senha" id="senha"><br><br>
+
+
+                <select name="genero" id="genero">
+                    <option value="masculino">Masculino</option>
+                    <option value="feminino">Feminino</option>
+                </select><br><br>
+
+                <label for="checkbox"><b>Interesses:</b></label><br>
+                <input type="checkbox" name="programacao" id="programacao"> Programação <br>
+                <input type="checkbox" name="design" id="design"> Design <br>
+                <input type="checkbox" name="musica" id="musica"> Música <br><br>
+                <label for="biografia"><b>Biografia:</b></label><br>
+                <textarea name="biografia" id="biografia" rows="6" cols="40"></textarea><br><br>
+
+                <input type="submit" name="Enviar" id="enviar"><br><br>
+            </form>
+        </section>
+        <footer>
+            <p>© 2025 Meu Site Pessoal</p>
+        </footer>
+    </body>
+</html>
